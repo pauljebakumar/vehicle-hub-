@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact - Vehicle Hub</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f1f5f9;
+}
+
+header{
+    background:#0f172a;
+    padding:15px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    color:white;
+    font-size:28px;
+    font-weight:bold;
+}
+
+nav a{
+    color:white;
+    margin:15px;
+    text-decoration:none;
+}
+
+nav a:hover{
+    color:gold;
+}
+
+.hero{
+    background:linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),
+    url("https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=1500");
+    background-size:cover;
+    background-position:center;
+    height:50vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:white;
+    text-align:center;
+}
+
+.hero h1{
+    font-size:45px;
+}
+
+.container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:30px;
+    padding:60px 8%;
+}
+
+form{
+    background:white;
+    padding:25px;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+input, textarea{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+    border:1px solid #ccc;
+    border-radius:8px;
+}
+
+button{
+    width:100%;
+    padding:12px;
+    background:#0f172a;
+    color:white;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:gold;
+    color:black;
+}
+
+.info{
+    background:#0f172a;
+    color:white;
+    padding:25px;
+    border-radius:12px;
+}
+
+.info h3{
+    margin-bottom:10px;
+}
+
+.info p{
+    margin:10px 0;
+    line-height:1.6;
+}
+
+footer{
+    background:#0f172a;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+<div class="logo">🚗 Vehicle Hub</div>
+
+<nav>
+<a href="index.html" target="_blank">Home</a>
+<a href="vehicles.html" target="_blank">Vehicles</a>
+<a href="about.html" target="_blank">About</a>
+<a href="contact.html" target="_blank">Contact</a>
+</nav>
+</header>
+
+<div class="hero">
+<h1>Contact Us</h1>
+</div>
+
+<div class="container">
+<form onsubmit="return submitForm()">
+
+<h2>Send Message</h2>
+
+<input type="text" id="name" placeholder="Your Name" required>
+
+<input type="email" id="email" placeholder="Your Email" required>
+
+<input type="text" id="subject" placeholder="Subject">
+
+<textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+
+<button type="submit">Send Message</button>
+
+</form>
+<div class="info">
+
+<h3>📍 Contact Info</h3>
+
+<p>🚗 Vehicle Hub Showroom</p>
+<p>📞 +91 98765 43210</p>
+<p>📧 support@vehiclehub.com</p>
+<p>📍 Tirupur, Tamil Nadu, India</p>
+
+<hr style="margin:15px 0;">
+
+<h3>🕒 Working Hours</h3>
+
+<p>Mon - Sat: 9:00 AM - 8:00 PM</p>
+<p>Sunday: 10:00 AM - 4:00 PM</p>
+
+<hr style="margin:15px 0;">
+
+<h3>🌐 Support</h3>
+
+<p>We respond within 24 hours.</p>
+
+</div>
+
+</div>
+<footer>
+© 2026 Vehicle Hub | All Rights Reserved
+</footer>
+
+<script>
+function submitForm(){
+    let name = document.getElementById("name").value;
+    let email = document.getElementById("email").value;
+
+    if(name === "" || email === ""){
+        alert("Please fill required fields");
+        return false;
+    }
+
+    alert("Message sent successfully!");
+    return false;
+}
+</script>
+
+</body>
+</html>
